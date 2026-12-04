@@ -3,7 +3,7 @@
 ordem_dos_alquimistas;0;QUEST_COMPLETE;1;UNLOCK_ROUTE;bree_portao_sul;;O Mestre Alquimista autorizou sua passagem pelo Portão Sul.
 ordem_dos_alquimistas;0;QUEST_COMPLETE;2;UNLOCK_ROUTE;verdes_ermos_bree;;
 # QUEST 2
-o_discipulo;4;STEP_COMPLETE;1;UNLOCK_ROUTE;verdes_ermos_gruta_relamparrocha;;Você descobriu a entrada da Gruta Relamparrocha.
+o_discipulo;4;STEP_COMPLETE;1;UNLOCK_ROUTE;verdes_ermos_gruta_relamparrocha;;Você descobriu a entrada da Gruta de Relamparrocha.
 o_discipulo;6;STEP_COMPLETE;1;UNLOCK_ROUTE;gruta_relamparrocha_verdes_ermos;;
 o_discipulo;6;STEP_COMPLETE;2;UNLOCK_ROUTE;gruta_relamparrocha_bree;;
 # QUEST 3

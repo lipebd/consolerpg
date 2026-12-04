@@ -10,7 +10,7 @@ o_discipulo;1;Rastros nos ermos;Investigue os goblins de Verdes Ermos e procure 
 o_discipulo;2;Pistas entre sucatas;Retorne ao Mestre Alquimista e relate o que descobriu sobre os goblins.
 o_discipulo;3;Novas compressas;Vença batalhas em Verdes Ermos e colete Pelos Lupinos para a produção de novas compressas enquanto o Mestre analisa suas anotações sobre os goblins.
 o_discipulo;4;Anotações e cuidados;Retorne ao Mestre Alquimista para entregar os Pelos Lupinos e verificar se ele descobriu alguma coisa sobre os goblins.
-o_discipulo;5;Gruta Relamparrocha;Segundo o Mestre Alquimista, a Gruta Relamparrocha é onde os goblins vivem. Vá até lá procurar pelo discípulo desaparecido.
+o_discipulo;5;Gruta de Relamparrocha;Segundo o Mestre Alquimista, a Gruta de Relamparrocha é onde os goblins vivem. Vá até lá procurar pelo discípulo desaparecido.
 o_discipulo;6;Prisioneiro dos goblins;Avance pelos túneis, encontre o discípulo e derrote quem o mantém prisioneiro. Tenha cuidado com inimigos extraordinariamente fortes.
 o_discipulo;7;O discípulo resgatado;Retorne ao Mestre Alquimista com o discípulo resgatado e entregue a Merumã Dourada recuperada na gruta.
 
@@ -52,6 +52,6 @@ os_sete_caminhos;17;O peso do Silêncio;Visite o Galho do Silêncio e converse c
 os_sete_caminhos;18;Vontade inabalável;Enfrente criaturas alteradas por forças artificiais sem permitir que o caos delas determine suas ações.
 os_sete_caminhos;19;A própria voz;Retorne ao Mentor do Silêncio depois de interromper as criaturas.
 os_sete_caminhos;20;O antigo Valor;Visite o Galho da Ruína e converse com seu mentor para conhecer a última prova.
-os_sete_caminhos;21;O que resta da queda;Retorne à Gruta Relamparrocha e continue avançando mesmo sem a promessa de reconhecimento ou recompensa.
+os_sete_caminhos;21;O que resta da queda;Retorne à Gruta de Relamparrocha e continue avançando mesmo sem a promessa de reconhecimento ou recompensa.
 os_sete_caminhos;22;Aquilo que permanece;Retorne ao Mentor da Ruína e conclua as provas dos sete galhos.
 os_sete_caminhos;23;O Julgamento dos Sete Presságios;Apresente-se ao Mestre da Cerimônia e descubra qual caminho responderá às suas escolhas.

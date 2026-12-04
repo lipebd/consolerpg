@@ -67,7 +67,7 @@ oferta_ordem_dos_alquimistas;1;NPC;mestre_alquimista;{leaderName}, receio que ai
 oferta_ordem_dos_alquimistas;2;NPC;mestre_alquimista;A doença que atingiu seu pai é diferente de tudo o que já encontramos.
 oferta_ordem_dos_alquimistas;3;NPC;mestre_alquimista;Ele não é o único. Outros moradores de Bree começaram a apresentar os mesmos sintomas.
 oferta_ordem_dos_alquimistas;4;NPC;mestre_alquimista;Ainda são poucos casos, mas novos pacientes chegam a cada dia.
-oferta_ordem_dos_alquimistas;5;NPC;mestre_alquimista;Um de meus discípulos partiu em busca de um ingrediente raro que talvez nos ajude a preparar um tratamento.
+oferta_ordem_dos_alquimistas;5;NPC;mestre_alquimista;Nilo, um dos meus discípulos, partiu em busca de um ingrediente raro que talvez nos ajude a preparar um tratamento.
 oferta_ordem_dos_alquimistas;6;NPC;mestre_alquimista;Ele deveria ter retornado há algum tempo, mas ainda não tivemos notícias.
 oferta_ordem_dos_alquimistas;7;NPC;mestre_alquimista;Seu pai piorou, mas agora está estável. Pegue essa compressa gelada, entregue pra sua mãe.
 aceite_ordem_dos_alquimistas;1;NPC;mestre_alquimista;Fique com eles por alguns instantes.
@@ -94,7 +94,7 @@ palavras_febris_pai;9;LEADER;;Vai ficar tudo bem.
 decisao_mestre_alquimista;1;NPC;mestre_alquimista;Falou com seus pais?
 decisao_mestre_alquimista;2;LEADER;;Sim.
 decisao_mestre_alquimista;3;NPC;mestre_alquimista;Sinto muito por não podermos oferecer respostas melhores.
-decisao_mestre_alquimista;4;NPC;mestre_alquimista;Meu discípulo foi em direção aos Verdes Ermos, em busca de uma Merumã Dourada.
+decisao_mestre_alquimista;4;NPC;mestre_alquimista;Nilo foi em direção aos Verdes Ermos, em busca de uma Merumã Dourada.
 decisao_mestre_alquimista;5;NPC;mestre_alquimista;Ela é muito rara, a usamos para tratar as doenças mais agressivas.
 decisao_mestre_alquimista;6;NPC;mestre_alquimista;Para essa nova doença, a Merumã Dourada não significa cura garantida, mas aliviaria a dor dos doentes enquanto buscamos um tratamento.
 decisao_mestre_alquimista;7;NPC;mestre_alquimista;Os alquimistas que restaram precisam permanecer em Bree, cuidando dos enfermos e continuando a pesquisa.
@@ -114,11 +114,11 @@ decisao_mestre_alquimista;20;NPC;mestre_alquimista;E então discutiremos como en
 decisao_mestre_alquimista;21;LEADER;;Voltarei mais forte e vou provar que mereço sua confiança para essa missão.
 # QUEST 2
 oferta_o_discipulo;1;NPC;mestre_alquimista;Parece que você realmente levou a sério o meu pedido, {leaderName}.
-oferta_o_discipulo;2;NPC;mestre_alquimista;Agora que você tem mais experiência e conhece os arredores, preciso falar sobre o discípulo que enviei em busca da Merumã Dourada.
+oferta_o_discipulo;2;NPC;mestre_alquimista;Agora que você tem mais experiência e conhece os arredores, preciso falar sobre Nilo, que enviei em busca da Merumã Dourada.
 oferta_o_discipulo;3;NPC;mestre_alquimista;Ele deveria ter retornado há dias.
 oferta_o_discipulo;4;NPC;mestre_alquimista;Alguns viajantes relataram term visto goblins carregando objetos de alquimia pelos campos.
 oferta_o_discipulo;5;NPC;mestre_alquimista;Temo que algo horrível possa ter acontecido com ele.
-oferta_o_discipulo;6;NPC;mestre_alquimista;Como parece que posso confiar em você agora, peço que investigue essas criaturas e descubra se elas sabem algo sobre seu desaparecimento.
+oferta_o_discipulo;6;NPC;mestre_alquimista;Como parece que posso confiar em você agora, peço que investigue essas criaturas e descubra se sabem algo sobre o desaparecimento de Nilo.
 aceite_o_discipulo;1;NPC;mestre_alquimista;Comece pelos Goblins Catadores e Saqueadores de Verdes Ermos.
 aceite_o_discipulo;2;NPC;mestre_alquimista;Analise o comportamento deles com atenção. Você pode fazer isso através das suas Táticas.
 aceite_o_discipulo;3;NPC;mestre_alquimista;Qualquer detalhe pode revelar para onde levaram meu discípulo.
@@ -130,7 +130,7 @@ pistas_entre_sucatas;3;NPC;mestre_alquimista;Então parece que os goblins realme
 pistas_entre_sucatas;4;NPC;mestre_alquimista;Obrigado pelas suas anotações. Vou analisá-las com calma antes de indicar um caminho seguro.
 pistas_entre_sucatas;5;NPC;mestre_alquimista;Enquanto isso, preciso que você reúna Pelos Lupinos para produzirmos novas compressas.
 pistas_entre_sucatas;6;NPC;mestre_alquimista;Recebemos uma nova família e não temos o suficiente para todos.
-pistas_entre_sucatas;7;NARRATOR;;Uma pessoa que acompanhava a conversa se aproxima.
+pistas_entre_sucatas;7;NARRATOR;;{recruitName:jovem_de_bree}, que acompanhava a conversa, se aproxima.
 pistas_entre_sucatas;8;RECRUIT;jovem_de_bree;Com licença. Não pude evitar ouvir a conversa.
 pistas_entre_sucatas;9;RECRUIT;jovem_de_bree;Minha mãe e minha irmã também estão sob os cuidados dos alquimistas.
 pistas_entre_sucatas;10;RECRUIT;jovem_de_bree;Ouvi dizer que algumas pessoas infectadas começaram a apresentar mudanças no corpo.
@@ -140,15 +140,15 @@ pistas_entre_sucatas;13;RECRUIT;jovem_de_bree;Vou conversar com elas e ver se de
 pistas_entre_sucatas;14;RECRUIT;jovem_de_bree;Quando eu descobrir alguma coisa, espero poder contar com sua ajuda.
 pelos_lupinos_pendentes;1;NPC;mestre_alquimista;Você ainda não coletou Pelos Lupinos suficientes para preparar as compressas.
 pelos_lupinos_pendentes;2;NPC;mestre_alquimista;Precisarei de três antes que possamos continuar.
-anotacoes_e_cuidados;1;LEADER;;Mestre Alquimista! Consegui os Pelos Lupinos.
+anotacoes_e_cuidados;1;LEADER;;Gaspar! Consegui os Pelos Lupinos.
 anotacoes_e_cuidados;2;NPC;mestre_alquimista;Ah, {leaderName}. Muito bem. Eles vão ajudar a aliviar a febre enquanto continuamos procurando uma cura.
 anotacoes_e_cuidados;3;NPC;mestre_alquimista;A propósito, também terminei de analisar suas anotações. Agradeço novamente por ter conseguido informações tão completas.
 anotacoes_e_cuidados;4;NPC;mestre_alquimista;Os goblins fugiram em direção à Gruta de Relamparrocha. Tudo indica que aquele é o habitat dessas criaturas.
-anotacoes_e_cuidados;5;NPC;mestre_alquimista;Não me resta dúvidas de que levaram meu discípulo para lá.
-anotacoes_e_cuidados;6;NPC;mestre_alquimista;{leaderName}, peço sua ajuda mais uma vez. Encontre meu discípulo e recupere a Merumã Dourada.
+anotacoes_e_cuidados;5;NPC;mestre_alquimista;Não me resta dúvidas de que levaram Nilo para lá.
+anotacoes_e_cuidados;6;NPC;mestre_alquimista;{leaderName}, peço sua ajuda mais uma vez. Encontre Nilo e recupere a Merumã Dourada.
 meruma_dourada_pendente;1;NPC;mestre_alquimista;Você retornou sem a Merumã Dourada.
 meruma_dourada_pendente;2;NPC;mestre_alquimista;Sem ela, ainda não podemos avançar na preparação do tratamento.
-confronto_mestre_eletrogoblin;1;NARRATOR;;No fundo da gruta, cabos improvisados conduzem energia das eletrorrochas até uma bancada. Atrás dela, o discípulo desaparecido está preso.
+confronto_mestre_eletrogoblin;1;NARRATOR;;No fundo da gruta, cabos improvisados conduzem energia das eletrorrochas até uma bancada. Atrás dela, Nilo está preso.
 confronto_mestre_eletrogoblin;2;NPC;discipulo_alquimista;Aqui! Por favor, me ajude!
 confronto_mestre_eletrogoblin;3;ENEMY;mestre_eletrogoblin;Mais um intruso. Vocês nunca aprendem a ficar longe da minha gruta?
 confronto_mestre_eletrogoblin;4;LEADER;;Intruso? Vocês sequestraram alguém. Claro que viríamos atrás! Solte ele e devolva nossa Merumã Dourada.
@@ -174,10 +174,10 @@ oferta_entre_caminhos;2;NPC;mae_protagonista;Seu pai finalmente conseguiu dormir
 oferta_entre_caminhos;3;NPC;mae_protagonista;O remédio de Merumã Dourada amenizou a febre e deixou a respiração dele mais tranquila.
 oferta_entre_caminhos;4;NPC;mae_protagonista;Não sei como agradecer pelo você que fez.
 oferta_entre_caminhos;5;NPC;mae_protagonista;Mas saber que minha criança entrou naquela gruta também me deixou apavorada.
-oferta_entre_caminhos;6;NARRATOR;;Uma presença conhecida se aproxima e interrompe a conversa.
+oferta_entre_caminhos;6;NARRATOR;;{recruitName:jovem_de_bree} se aproxima e interrompe a conversa.
 oferta_entre_caminhos;7;RECRUIT;jovem_de_bree;Eu também queria agradecer.
 oferta_entre_caminhos;8;RECRUIT;jovem_de_bree;Minha irmã apresentou alguma melhora depois que os alquimistas começaram a trabalhar com a fruta.
-oferta_entre_caminhos;9;RECRUIT;jovem_de_bree;Enquanto você procurava o discípulo do Mestre, conversei com os meus conhecidos perto do Portão Leste.
+oferta_entre_caminhos;9;RECRUIT;jovem_de_bree;Enquanto você procurava Nilo, conversei com os meus conhecidos perto do Portão Leste.
 oferta_entre_caminhos;10;RECRUIT;jovem_de_bree;Do outro lado fica Entrelinhas. E, além dela, Entrelugar.
 oferta_entre_caminhos;11;RECRUIT;jovem_de_bree;Aquela cidade maluca foi construída ao redor de uma enorme anomalia espaço-temporal.
 oferta_entre_caminhos;12;RECRUIT;jovem_de_bree;Aparentemente, isso acaba atraindo cientistas e pesquisadores interessados em fenômenos que ninguém mais consegue explicar.
@@ -199,7 +199,7 @@ antes_de_partir;4;NPC;mae_protagonista;Então vá.
 antes_de_partir;5;NPC;mae_protagonista;Encontre quem possa nos ajudar, mas não se esqueça de ter cuidado.
 antes_de_partir;6;NPC;mae_protagonista;Seu pai precisa de você. E eu também.
 antes_de_partir;7;LEADER;;Eu vou me cuidar. Mas também prometo que vou encontrar mais pistas sobre essa doença, nem que eu precise atravessar o continente.
-antes_de_partir;8;NPC;mae_protagonista;Antes de ir ao Portão Leste, procure o Mestre Alquimista.
+antes_de_partir;8;NPC;mae_protagonista;Antes de ir ao Portão Leste, procure Gaspar.
 antes_de_partir;9;NPC;mae_protagonista;Ele conhece histórias sobre Entrelinhas e poderá orientar sua viagem.
 orientacoes_entrelinhas;1;NPC;mestre_alquimista;Então você pretende atravessar Entrelinhas.
 orientacoes_entrelinhas;2;NPC;mestre_alquimista;Acho que você já se demonstrou capaz, então não vou tentar te convencer a não ir.
@@ -241,14 +241,14 @@ oferta_energia_residual;9;NPC;cliente_taverna_entrelugar;Posso indicar o caminho
 aceite_energia_residual;1;NPC;cliente_taverna_entrelugar;Ótimo. Pra chegarem até lá, virem à esquerda, depois voltem pra trás e subam. Lá de cima, desçam.
 aceite_energia_residual;2;LEADER;;Subir aonde?
 aceite_energia_residual;3;NPC;cliente_taverna_entrelugar;Você está em Entrelugar. Vai entender na hora, mesmo que a hora já tenha passado.
-aceite_energia_residual;4;NPC;cliente_taverna_entrelugar;De qualquer forma, sugiro começarem pela Pesquisadora da Anomalia. Ela conhece transformações impossíveis melhor do que qualquer pessoa daqui.
+aceite_energia_residual;4;NPC;cliente_taverna_entrelugar;De qualquer forma, sugiro começarem pela Íria. Ela conhece transformações impossíveis melhor do que qualquer pessoa daqui.
 aceite_energia_residual;5;NPC;cliente_taverna_entrelugar;Convencê-la a falar de algo além de Entrelugar será problema de vocês.
 aceite_energia_residual;6;RECRUIT;jovem_de_bree;Depois de Entrelinhas, isso parece fácil.
 aceite_energia_residual;7;LEADER;;Você acabou de condenar nossa visita.
 recusa_energia_residual;1;NPC;cliente_taverna_entrelugar;Tudo bem.
 recusa_energia_residual;2;NPC;cliente_taverna_entrelugar;Se mudarem de ideia, o Instituto provavelmente continuará no mesmo lugar.
 recusa_energia_residual;3;NPC;cliente_taverna_entrelugar;Provavelmente.
-questao_menor;1;LEADER;;Com licença. Você é a Pesquisadora da Anomalia, correto?
+questao_menor;1;LEADER;;Com licença. Você é a Íria, correto?
 questao_menor;2;NPC;pesquisadora_anomalia;Ah, olá! Sim, sou eu. Mas estou muito ocupada no momento, então, se não tiverem informações valiosas, peço que voltem ontem.
 questao_menor;3;LEADER;;Uma doença desconhecida começou a se espalhar por Bree.
 questao_menor;4;RECRUIT;jovem_de_bree;Algumas pessoas infectadas estão sofrendo transformações no corpo.
@@ -260,7 +260,7 @@ questao_menor;9;RECRUIT;jovem_de_bree;Minha irmã pode estar virando um monstro 
 questao_menor;10;NPC;pesquisadora_anomalia;Sinto muito, mas não posso ajudar.
 questao_menor;11;NPC;pesquisadora_anomalia;Também posso dizer que interromper uma medição iniciada amanhã seria extremamente inconveniente.
 questao_menor;12;LEADER;;Estamos avançando bastante.
-questao_menor;13;NPC;pesquisadora_anomalia;Aff. Está bem, procurem o pesquisador responsável pelos estudos de Sanguemar.
+questao_menor;13;NPC;pesquisadora_anomalia;Aff. Está bem, procurem Damião, que estuda Sanguemar.
 questao_menor;14;NPC;pesquisadora_anomalia;Ele relaciona praticamente tudo àquela mancha.
 mancha_vermelha;1;NPC;pesquisador_sanguemar;Febre, delírios e alterações físicas?
 mancha_vermelha;2;NPC;pesquisador_sanguemar;Sanguemar.
@@ -275,7 +275,7 @@ mancha_vermelha;10;NPC;pesquisador_sanguemar;Isso não encerra a possibilidade. 
 mancha_vermelha;11;RECRUIT;jovem_de_bree;Isso não demonstra absolutamente nada.
 mancha_vermelha;12;LEADER;;Ei! Você quer que nos ajudem ou não?
 mancha_vermelha;13;NPC;pesquisador_sanguemar;Discordâncias são fundamentais para o avanço científico.
-mancha_vermelha;14;NPC;pesquisador_sanguemar;Sugiro que levem os sintomas a nosso Arquivista.
+mancha_vermelha;14;NPC;pesquisador_sanguemar;Sugiro que levem os sintomas até Olívia.
 mancha_vermelha;15;NPC;pesquisador_sanguemar;Talvez ele encontre algum relato antigo que apoie minha hipótese.
 mancha_vermelha;16;RECRUIT;jovem_de_bree;Ou que apoie qualquer hipótese.
 registros_antigos;1;NPC;arquivista_entrequando;Transformações progressivas acompanhadas de febre...
@@ -287,7 +287,7 @@ registros_antigos;6;NPC;arquivista_entrequando;Por muito tempo, barreiras natura
 registros_antigos;7;NPC;arquivista_entrequando;Se algo atravessou essas barreiras, alguém precisa analisar sua assinatura energética.
 registros_antigos;8;RECRUIT;jovem_de_bree;Finalmente alguém que parece saber do que está falando.
 registros_antigos;9;NPC;arquivista_entrequando;Não confunda reconhecer uma pergunta com conhecer a resposta.
-registros_antigos;10;NPC;arquivista_entrequando;O Mago Pesquisador vem d'O Vão. Que tal conversarem com ele?
+registros_antigos;10;NPC;arquivista_entrequando;Nicanor vem d'O Vão. Que tal conversarem com ele?
 registros_antigos;11;NPC;arquivista_entrequando;Ele conhece as antigas proteções do oeste melhor do que qualquer pessoa neste Instituto.
 mago_do_vao;1;NPC;mago_pesquisador;Não precisam repetir tudo.
 mago_do_vao;2;NPC;mago_pesquisador;Consigo perceber os resíduos energéticos em vocês desde que entraram nesta sala.
@@ -356,7 +356,7 @@ primeira_resposta;26;NPC;mago_pesquisador;Garanto a vocês: se desejam continuar
 primeira_resposta;27;RECRUIT;jovem_de_bree;E você pretende simplesmente aparecer lá?
 primeira_resposta;28;NPC;mago_pesquisador;Pretendo chegar antes de vocês. Ontem.
 primeira_resposta;29;NPC;mago_pesquisador;Até lá.
-primeira_resposta;30;NARRATOR;;O mago ergue dois dedos. Por um instante, sua silhueta parece ocupar vários pontos da sala ao mesmo tempo. Então desaparece.
+primeira_resposta;30;NARRATOR;;Nicanor ergue dois dedos. Por um instante, sua silhueta parece ocupar vários pontos da sala ao mesmo tempo. Então desaparece.
 primeira_resposta;31;RECRUIT;jovem_de_bree;Ele sumiu! Isso foi magia ou distorção espacial?
 primeira_resposta;32;LEADER;;Depois de Entrelugar, eu não sei de mais nada.
 # QUEST 5
@@ -413,7 +413,7 @@ oferta_sete_caminhos;50;NPC;ancia_setegalhos;Se fosse possível explicar exatame
 oferta_sete_caminhos;51;RECRUIT;jovem_de_bree;Ai, caramba! Que susto!
 oferta_sete_caminhos;52;RECRUIT;jovem_de_bree;As pessoas daqui costumam aparecer do nada no meio das conversas?!
 oferta_sete_caminhos;53;NPC;ancia_setegalhos;Somente quando demoram demais para fazer a pergunta correta.
-oferta_sete_caminhos;54;NPC;mago_pesquisador_setegalhos;Esta é uma das anciãs de Setegalhos. Ela presenciou mais cerimônias do que qualquer registro preservado no Instituto Entrequando.
+oferta_sete_caminhos;54;NPC;mago_pesquisador_setegalhos;Esta é Alzira, uma das anciãs de Setegalhos. Ela presenciou mais cerimônias do que qualquer registro preservado no Instituto Entrequando.
 oferta_sete_caminhos;55;NPC;ancia_setegalhos;Inclusive aquela em que o último Mestre Flagelo recebeu o emblema do escudo.
 oferta_sete_caminhos;56;LEADER;;Então... Você pode nos dizer como funciona essa tal cerimônia?
 oferta_sete_caminhos;57;NPC;ancia_setegalhos;Essa tal cerimônia?
@@ -436,7 +436,7 @@ aceite_sete_caminhos;4;LEADER;;Eu aceito.
 aceite_sete_caminhos;5;RECRUIT;jovem_de_bree;Pela minha mãe e pela minha irmã.
 aceite_sete_caminhos;6;RECRUIT;jovem_de_bree;Eu também aceito.
 aceite_sete_caminhos;7;NPC;ancia_setegalhos;Então não permitam que essas palavras se tornem apenas uma promessa confortável.
-aceite_sete_caminhos;8;NPC;mago_pesquisador_setegalhos;Procurem o Mestre da Cerimônia no Centro da Cerimônia dos Caminhos.
+aceite_sete_caminhos;8;NPC;mago_pesquisador_setegalhos;Procurem Eron no Centro da Cerimônia dos Caminhos.
 aceite_sete_caminhos;9;NPC;mago_pesquisador_setegalhos;Ele explicará os termos que acabaram de aceitar sem conhecer.
 aceite_sete_caminhos;10;RECRUIT;jovem_de_bree;Vocês não poderiam ter mencionado que existiam termos antes de nos perguntarem?
 aceite_sete_caminhos;11;NPC;mago_pesquisador_setegalhos;Vocês demonstraram novamente a Inocência necessária.
@@ -448,7 +448,7 @@ recusa_sete_caminhos;4;NPC;ancia_setegalhos;Os sete caminhos não desaparecerão
 recusa_sete_caminhos;5;NPC;mago_pesquisador_setegalhos;Retornem quando souberem por que desejam prosseguir, e reviveremos este momento como se nunca tivesse acontecido.
 termos_cerimonia_caminhos;1;NPC;mestre_cerimonia;Dois novos candidatos. Se chegaram até este salão, imagino que já tenham ouvido uma versão inspiradora daquilo que os aguarda.
 termos_cerimonia_caminhos;2;RECRUIT;jovem_de_bree;Também ouvimos que aceitamos termos que ainda não conhecemos.
-termos_cerimonia_caminhos;3;NPC;mestre_cerimonia;Então o Mago Pesquisador ofereceu uma descrição bastante precisa.
+termos_cerimonia_caminhos;3;NPC;mestre_cerimonia;Então Nicanor ofereceu uma descrição bastante precisa.
 termos_cerimonia_caminhos;4;LEADER;;Isso acontece com frequência?
 termos_cerimonia_caminhos;5;NPC;mestre_cerimonia;Com Flagelos? Constantemente.
 termos_cerimonia_caminhos;6;NPC;mestre_cerimonia;Por isso esta conversa existe.
@@ -489,7 +489,7 @@ prova_harmonia;6;NPC;mentor_harmonia;Ser Bardo tem muito menos a ver com música
 prova_harmonia;7;LEADER;;Várias notas diferentes soando bem juntas?
 prova_harmonia;8;NPC;mentor_harmonia;Uma resposta correta. Também é uma resposta incompleta.
 prova_harmonia;9;LEADER;;Pelo que percebi desde que cheguei a Setegalhos, respostas incompletas fazem parte da cerimônia.
-prova_harmonia;10;NPC;mentor_harmonia;Ah, {leaderName}, não vou roubar do Mago Pesquisador o título de enigmático. Mas posso dizer que todas as respostas são incompletas até serem vividas.
+prova_harmonia;10;NPC;mentor_harmonia;Ah, {leaderName}, não vou roubar do Nicanor o título de enigmático. Mas posso dizer que todas as respostas são incompletas até serem vividas.
 prova_harmonia;11;NPC;mentor_harmonia;Um Bardo não encontra força apenas na música. Encontra força naquilo que faz uma voz desejar ser ouvida.
 prova_harmonia;12;NPC;mentor_harmonia;Algumas pessoas cantam por esperança. Outras, para preservar uma memória. Algumas cantam porque o silêncio seria insuportável.
 prova_harmonia;13;NPC;mentor_harmonia;Agora, falando sério. Para compreender a Harmonia, você precisa descobrir a fonte da sua alegria.
@@ -627,7 +627,7 @@ prova_reflexo;18;NPC;mentor_reflexo;Agora, diga: se pudesse transformar uma part
 prova_reflexo;19;LEADER;;Meus pés, não preciso nem refletir muito. Atravessei Verdes Ermos vezes demais nos últimos dias.
 prova_reflexo;20;NPC;mentor_reflexo;Uma transformação motivada pela necessidade. Prática, temporária e, imagino, acompanhada por calçados maiores.
 prova_reflexo;21;NPC;mentor_reflexo;Mas nem toda transformação é escolhida por quem a sofre.
-prova_reflexo;22;NPC;mentor_reflexo;Na Gruta Relamparrocha existem Goblins Amálgamas, criaturas cujas formas foram alteradas além do desenvolvimento natural.
+prova_reflexo;22;NPC;mentor_reflexo;Na Gruta de Relamparrocha existem Goblins Amálgamas, criaturas cujas formas foram alteradas além do desenvolvimento natural.
 prova_reflexo;23;LEADER;;Já encontrei e derrotei alguns deles.
 prova_reflexo;24;NPC;mentor_reflexo;Encontrar não significa compreender. Desta vez, observe o que a transformação preservou e aquilo que ela retirou.
 prova_reflexo;25;NPC;mentor_reflexo;Analise um Goblin Amálgama e obtenha uma amostra da essência responsável por sua instabilidade.
@@ -640,7 +640,7 @@ prova_reflexo;31;NPC;mentor_reflexo;Retorne quando tiver analisado a criatura e 
 retorno_reflexo;1;NPC;mentor_reflexo;Você voltou! E sua postura está diferente.
 retorno_reflexo;2;LEADER;;Minha postura?
 retorno_reflexo;3;NPC;mentor_reflexo;Exatamente. Percebo tensão nos ombros e cuidado nas mãos. Imagino que esteja carregando a essência.
-retorno_reflexo;4;NARRATOR;;Você mostra ao Mentor do Reflexo a substância instável obtida do Goblin Amálgama.
+retorno_reflexo;4;NARRATOR;;Você mostra à Mentora do Reflexo a substância instável obtida do Goblin Amálgama.
 retorno_reflexo;5;NPC;mentor_reflexo;Não é extraordinária? Ela tenta assumir uma forma mesmo depois de separada da criatura.
 retorno_reflexo;6;LEADER;;Durante a análise, parecia que partes diferentes do Amálgama disputavam o mesmo corpo.
 retorno_reflexo;7;NPC;mentor_reflexo;E você conseguiu identificar qual delas era a verdadeira?
@@ -657,7 +657,7 @@ retorno_reflexo;17;NPC;mentor_reflexo;Não apenas a imagem que uma forma apresen
 retorno_reflexo;18;NPC;mentor_reflexo;Se ainda existe uma vontade aprisionada dentro da transformação, encontrar a cura significa libertá-la, não apenas restaurar sua aparência.
 retorno_reflexo;19;NPC;mentor_reflexo;Sua compreensão do Reflexo está completa.
 retorno_reflexo;20;NPC;mentor_reflexo;A essência permanece com você. Talvez ainda revele outras formas quando encontrar a pergunta correta.
-retorno_reflexo;21;NPC;mentor_reflexo;Agora estou curioso para descobrir qual galho chamará você em seguida.
+retorno_reflexo;21;NPC;mentor_reflexo;Agora estou curiosa para descobrir qual galho chamará você em seguida.
 retorno_reflexo;22;LEADER;;Pelo menos desta vez eu não precisei atravessar Verdes Ermos duas vezes.
 retorno_reflexo;23;NPC;mentor_reflexo;Tecnicamente, precisou atravessar na ida e na volta. Pode ir.
 # INSTANTE
@@ -818,7 +818,7 @@ prova_ruina;22;NPC;mentor_ruina;Mas também não fingimos que sofrer torna algu�
 prova_ruina;23;NPC;mentor_ruina;Dor pode ensinar. Também pode apenas machucar.
 prova_ruina;24;NPC;mentor_ruina;Quem sobrevive não deve ao mundo uma grande lição por aquilo que suportou. Às vezes, o sofrimento só existe porque sim.
 prova_ruina;25;LEADER;;Então qual é a minha prova?
-prova_ruina;26;NPC;mentor_ruina;Retorne à Gruta Relamparrocha. Vença três batalhas e derrote um Goblin Amálgama.
+prova_ruina;26;NPC;mentor_ruina;Retorne à Gruta de Relamparrocha. Vença três batalhas e derrote um Goblin Amálgama.
 prova_ruina;27;LEADER;;Tem alguém para resgatar?
 prova_ruina;28;NPC;mentor_ruina;Não.
 prova_ruina;29;LEADER;;Algum material importante para recuperar?
@@ -862,7 +862,7 @@ retorno_ruina;28;LEADER;;Claro que disseram.
 retorno_ruina;29;NPC;mentor_ruina;Sua compreensão da Ruína está completa.
 retorno_ruina;30;NPC;mentor_ruina;Não vou dizer que o escudo espera por você. Ele não respondeu a ninguém desde que nosso Mestre partiu.
 retorno_ruina;31;NPC;mentor_ruina;Mas você concluiu as sete provas. Isso ninguém pode retirar. E, no final das contas, a escolha é sempre sua.
-retorno_ruina;32;NPC;mentor_ruina;A Praça dos Emblemas será aberta. Quando estiver em condições, apresente-se ao Mestre da Cerimônia.
+retorno_ruina;32;NPC;mentor_ruina;A Praça dos Emblemas será aberta. Quando estiver em condições, apresente-se ao Eron.
 retorno_ruina;33;LEADER;;Valeu. Vou tentar não pisar naquela tábua ali na saída.
 retorno_ruina;34;NPC;mentor_ruina;Aquilo ali não foi um conselho. Foi a oitava prova.
 # PRÉ-JULGAMENTO
@@ -880,7 +880,7 @@ inicio_julgamento_sete_pressagios;11;RECRUIT;jovem_de_bree;Na minha cabeça, foi
 inicio_julgamento_sete_pressagios;12;LEADER;;E você? Qual acha que vai receber?
 inicio_julgamento_sete_pressagios;13;RECRUIT;jovem_de_bree;Depois de todas aquelas provas? Aceito qualquer uma que não exija atravessar Verdes Ermos outra vez.
 inicio_julgamento_sete_pressagios;14;LEADER;;Justo.
-inicio_julgamento_sete_pressagios;15;LEADER;;O Mentor da Ruína disse algo interessante.
+inicio_julgamento_sete_pressagios;15;LEADER;;Brás disse algo interessante.
 inicio_julgamento_sete_pressagios;16;LEADER;;Disse que, no final das contas, a escolha é sempre nossa.
 inicio_julgamento_sete_pressagios;17;RECRUIT;jovem_de_bree;Mas não são os emblemas que escolhem?
 inicio_julgamento_sete_pressagios;18;LEADER;;Também achei que fossem. Por isso me pergunto o que aquilo queria dizer.
@@ -905,7 +905,7 @@ encerramento_sete_caminhos;5;RECRUIT;jovem_de_bree;{leaderName}!
 encerramento_sete_caminhos;6;LEADER;;Você voltou!
 encerramento_sete_caminhos;7;RECRUIT;jovem_de_bree;Você também! E parece que o julgamento realmente encontrou um caminho para nós.
 encerramento_sete_caminhos;8;LEADER;;Ou nós encontramos.
-encerramento_sete_caminhos;9;RECRUIT;jovem_de_bree;Então era isso que o Mentor da Ruína queria dizer.
+encerramento_sete_caminhos;9;RECRUIT;jovem_de_bree;Então era isso que o Brás queria dizer.
 encerramento_sete_caminhos;10;NPC;mestre_cerimonia_praca;O julgamento revelou aquilo que suas escolhas já carregavam.
 encerramento_sete_caminhos;11;NPC;mestre_cerimonia_praca;Mas nenhum emblema possui autoridade para decidir quem vocês serão.
 encerramento_sete_caminhos;12;NPC;mestre_cerimonia_praca;A cerimônia está concluída. A partir deste momento, seus caminhos pertencem a vocês.

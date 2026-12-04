@@ -5,7 +5,7 @@ ordem_alquimistas_bree;bree;Ordem dos Alquimistas;O aroma intenso de ervas e rea
 taverna_entreato;entrelugar;Taverna do Entreato;Uma taverna movimentada onde viajantes, pesquisadores e habitantes de Entrelugar trocam histórias sobre caminhos que nem sempre levam ao mesmo destino.;
 instituto_entrequando;entrelugar;Instituto Entrequando;Um centro de pesquisa dedicado às anomalias de Entrelugar. Instrumentos de formatos improváveis ocupam suas salas, registrando medições que nem sempre obedecem à mesma ordem em que foram realizadas.;instituto_entrequando_visivel
 # SETEGALHOS
-sombra_sete_galhos;setegalhos;Sombra dos Sete Galhos;A sombra da árvore colossal cobre uma parte movimentada da vila sem impedir que a luz alcance suas ruas. Viajantes e moradores se reúnem entre raízes maiores que muitas construções.;
+sombra_sete_galhos;setegalhos;Sombra de Setegalhos;A sombra da árvore colossal cobre uma parte movimentada da vila sem impedir que a luz alcance suas ruas. Viajantes e moradores se reúnem entre raízes maiores que muitas construções.;
 centro_cerimonia_caminhos;setegalhos;Centro da Cerimônia dos Caminhos;Um amplo salão construído junto ao tronco colossal de Setegalhos. É aqui que candidatos conhecem os termos e as responsabilidades da cerimônia.;centro_cerimonia_visivel
 galho_harmonia;setegalhos;Galho da Harmonia;Uma construção amarela onde música, histórias e conversas se misturam aos sons da vila.;galhos_cerimonia_visiveis
 galho_instante;setegalhos;Galho do Instante;Uma construção azul aberta ao vento, repleta de alvos, mecanismos e observadores silenciosos.;galhos_cerimonia_visiveis

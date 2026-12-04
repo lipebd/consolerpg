@@ -1,3 +1,40 @@
 # id;outputItemId;name;description;materialItemId;requiredQuantity;...
 pocao_de_meruma;pocao_de_meruma;Preparar Poção de Merumã;Quatro Merumãs são maceradas e combinadas em uma poção restauradora.;meruma;4
+pocao_de_jumbuco;pocao_de_jumbuco;Preparar Poção de Jumbuco;Quatro Jumbucos são macerados e combinados em uma poção restauradora.;jumbuco;4
+pocao_de_aramao;pocao_de_aramao;Preparar Poção de Aramão;Quatro Aramãos são macerados e combinados em uma poção de mana.;aramao;4
+pocao_de_poranjo;pocao_de_poranjo;Preparar Poção de Poranjo;Quatro Poranjos são macerados e combinados em uma poção de stamina.;poranjo;4
+tecido_simples;tecido_simples;Produzir Tecido Simples;Fibras vegetais são tratadas e entrelaçadas para produzir um tecido básico.;fibra_vegetal;4
+couro_tratado;couro_tratado;Preparar Couro Tratado;Couro selvagem é curtido e tratado com sal cristalizado.;couro_selvagem;3;sal_cristalizado;1
+reagente_arcano;reagente_arcano;Preparar Reagente Arcano;Sementes arcanas são combinadas com pó luminoso para formar um reagente mágico.;semente_arcana;2;po_luminoso;1
+liga_eletromecanica;liga_eletromecanica;Forjar Liga Eletromecânica;Ferro é fundido com componentes de sucata para produzir uma liga resistente.;ferro;4;sucata_eletromecanica;2
+placa_reforcada;placa_reforcada;Forjar Placa Reforçada;Placas minerais são reforçadas com liga eletromecânica.;placa_mineral;2;liga_eletromecanica;1
+marola;marola;Preparar Marola;Uma presa predadora e uma Merumã são combinadas em um preparado que aumenta o poder físico.;presa_predadora;1;meruma;1
+ampo;ampo;Preparar Ampo;Couro tratado e uma carapaça marinha formam um preparado defensivo.;couro_tratado;1;carapaca_marinha;1
+litilo;litilo;Preparar Litilo;Um reagente arcano concentrado em uma pequena dose fortalece o poder mágico.;reagente_arcano;1
+clarameijo;clarameijo;Preparar Clarameijo;Sal cristalizado e carapaça marinha são combinados em um preparado de proteção mágica.;sal_cristalizado;2;carapaca_marinha;1
+mentocila;mentocila;Preparar Mentocila;Fibras leves de Briselho são combinadas com uma Merumã para produzir um estimulante.;fibra_briselho;2;meruma;1
+abacaluz;abacaluz;Preparar Abacaluz;Uma pena de Corújaro e sal cristalizado formam um preparado de sorte.;pena_corujaro;1;sal_cristalizado;1
+pocao_da_normalizacao_belica;pocao_da_normalizacao_belica;Preparar Poção da Normalização Bélica;Um reagente arcano é combinado a uma presa predadora e pó luminoso para remover penalidades de combate.;reagente_arcano;1;presa_predadora;1;po_luminoso;1
+pocao_da_normalizacao_guardia;pocao_da_normalizacao_guardia;Preparar Poção da Normalização Guardiã;Placa mineral, carapaça marinha e sal cristalizado formam um preparado defensivo de purificação.;placa_mineral;1;carapaca_marinha;1;sal_cristalizado;1
+pocao_da_normalizacao_sorrateira;pocao_da_normalizacao_sorrateira;Preparar Poção da Normalização Sorrateira;Fibras de Briselho, pena de Corújaro e sal cristalizado formam um preparado purificador.;fibra_briselho;1;pena_corujaro;1;sal_cristalizado;1
+pocao_da_normalizacao_total;pocao_da_normalizacao_total;Preparar Poção da Normalização Total;Um composto de reagentes físicos e mágicos capaz de remover todas as penalidades de atributos.;reagente_arcano;2;placa_mineral;1;pena_corujaro;1;sal_cristalizado;2
+adaga_comum;adaga_comum;Forjar Adaga Comum;Uma adaga equilibrada e confiável é forjada com ferro e madeira.;ferro;3;madeira;1
+adaga_pesada;adaga_pesada;Forjar Adaga Pesada;Uma lâmina curta reforçada é produzida com ferro e couro tratado.;ferro;5;couro_tratado;1
 espada_de_ferro;espada_de_ferro;Forjar Espada de Ferro;Um cabo de madeira é combinado a uma lâmina moldada em ferro.;madeira;3;ferro;5
+foice_comum;foice_comum;Forjar Foice Comum;Uma ferramenta agrícola é adaptada para produzir cortes largos em combate.;ferro;4;madeira;2
+luvas_de_couro;luvas_de_couro;Confeccionar Luvas de Couro;Luvas simples são reforçadas com couro tratado e uma pequena peça de ferro.;couro_tratado;3;ferro;1
+alaude_de_madeira;alaude_de_madeira;Construir Alaúde de Madeira;Um instrumento simples é construído com madeira e fibras resistentes.;madeira;4;fibra_vegetal;2
+arco_de_caca;arco_de_caca;Construir Arco de Caça;Um arco leve é produzido com madeira e couro tratado.;madeira;4;couro_tratado;2
+arco_recurvo;arco_recurvo;Construir Arco Recurvo;Um arco compacto é reforçado com couro tratado e fibras leves.;madeira;5;couro_tratado;2;fibra_briselho;1
+cetro_comum;cetro_comum;Confeccionar Cetro Comum;Um foco arcano simples é construído com madeira e uma semente arcana.;madeira;2;semente_arcana;1
+cajado_comum;cajado_comum;Confeccionar Cajado Comum;Um cajado simples é preparado com madeira e uma semente arcana.;madeira;4;semente_arcana;1
+grimorio_comum;grimorio_comum;Montar Grimório Comum;Páginas encadernadas com tecido simples recebem um núcleo de energia arcana.;tecido_simples;3;semente_arcana;2
+pistola_comum;pistola_comum;Montar Pistola Comum;Uma arma simples é construída com peças metálicas, madeira e sucata eletromecânica.;ferro;4;madeira;2;sucata_eletromecanica;1
+rifle_de_caca;rifle_de_caca;Montar Rifle de Caça;Um rifle resistente é construído com ferro, madeira e componentes mecânicos.;ferro;5;madeira;4;sucata_eletromecanica;1
+vestes_comuns;vestes_comuns;Confeccionar Vestes Comuns;Vestes leves são confeccionadas a partir de tecido simples.;tecido_simples;4
+vestes_reforcadas;vestes_reforcadas;Confeccionar Vestes Reforçadas;Vestes leves são reforçadas com couro tratado.;tecido_simples;5;couro_tratado;1
+robe_de_brim;robe_de_brim;Confeccionar Robe de Brim;Um tecido resistente é reforçado com fibras leves para uso prolongado.;tecido_simples;5;fibra_briselho;1
+uniforme_comum;uniforme_comum;Confeccionar Uniforme Comum;Um conjunto prático é produzido com tecido simples e couro tratado.;tecido_simples;4;couro_tratado;1
+uniforme_reforcado;uniforme_reforcado;Confeccionar Uniforme Reforçado;Um uniforme é reforçado com tecido adicional e couro tratado.;tecido_simples;5;couro_tratado;2
+gibao_comum;gibao_comum;Confeccionar Gibão Comum;Uma proteção pesada é feita com couro tratado e componentes metálicos.;couro_tratado;4;ferro;2
+gibao_reforcado;gibao_reforcado;Confeccionar Gibão Reforçado;Um gibão pesado recebe placas metálicas adicionais para suportar impactos.;couro_tratado;5;ferro;3

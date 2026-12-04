@@ -48,6 +48,44 @@ ferro;MATERIAL;true;50;20;Ferro;Um metal resistente obtido principalmente em min
 essencia_transformacao_amalgama;MATERIAL;false;;;Essência da Transformação;Uma substância instável extraída de um Goblin Amálgama. Sua forma parece mudar quando não está sendo observada.
 fragmento_energia_residual;MATERIAL;false;;;Fragmento de Energia Residual;Um componente retirado das criaturas mecânicas das Minas do Além-Túmulo. Ainda pulsa com uma energia difícil de identificar.
 meruma_dourada;MATERIAL;false;;;Merumã Dourada;Uma fruta dourada raríssima. Utilizada pelos Alquimistas em tratamentos das mais diversas doenças.
+couro_selvagem;MATERIAL;true;18;6;Couro Selvagem;Couro resistente obtido de criaturas selvagens.
+presa_predadora;MATERIAL;true;20;7;Presa Predadora;Uma presa resistente obtida de criaturas carnívoras.
+glandula_venenosa;MATERIAL;true;18;6;Glândula Venenosa;Uma pequena glândula que conserva propriedades tóxicas.
+fibra_vegetal;MATERIAL;true;12;4;Fibra Vegetal;Fibras resistentes retiradas de plantas e criaturas vegetais.
+semente_arcana;MATERIAL;true;18;6;Semente Arcana;Uma semente que conserva uma pequena quantidade de energia mágica.
+pena_corujaro;MATERIAL;true;25;8;Pena de Corújaro;Uma grande pena que conserva parte da energia mágica da ave.
+sucata_eletromecanica;MATERIAL;true;20;7;Sucata Eletromecânica;Peças metálicas e componentes elétricos recuperados de máquinas.
+fragmento_eletrorrocha;MATERIAL;true;25;8;Fragmento de Eletrorrocha;Um fragmento mineral carregado de energia elétrica.
+fluido_eletromagnetico;MATERIAL;false;;;Fluido Eletromagnético;O fluido eletromagnético que substitui o sangue do Mestre Eletrogoblin.
+tecido_sombrio;MATERIAL;true;20;7;Tecido Sombrio;Um tecido sobrenatural extraído de criaturas ligadas ao mundo dos mortos.
+po_luminoso;MATERIAL;true;20;7;Pó Luminoso;Um pó brilhante que conserva energia mágica de pequenas criaturas luminosas.
+fibra_briselho;MATERIAL;true;22;7;Fibra de Briselho;Uma fibra leve e resistente obtida de Briselhos.
+palha_encantada;MATERIAL;true;18;6;Palha Encantada;Palha que ainda conserva a magia agrícola que animava a Espantação.
+chifre_energetico;MATERIAL;true;25;8;Chifre Energético;Um fragmento de chifre que acumula energia mágica natural.
+placa_mineral;MATERIAL;true;24;8;Placa Mineral;Uma placa rígida formada ou reforçada por minerais naturais.
+teia_carregada;MATERIAL;true;24;8;Teia Carregada;Fios de teia que absorveram energia mágica de criaturas luminosas.
+sal_cristalizado;MATERIAL;true;12;4;Sal Cristalizado;Cristais de sal obtidos das criaturas costeiras de Sanguemar.
+carapaca_marinha;MATERIAL;true;20;7;Carapaça Marinha;Uma carapaça resistente de criaturas que vivem junto ao litoral.
+veneno_aquatico;MATERIAL;true;20;7;Veneno Aquático;Uma substância tóxica produzida por criaturas das águas de Sanguemar.
+escama_sanguemar;MATERIAL;true;22;7;Escama de Sanguemar;Uma escama resistente pertencente às criaturas das águas de Sanguemar.
+barbatana_noturna;MATERIAL;true;20;7;Barbatana Noturna;Uma barbatana leve e resistente de criaturas ativas durante a noite.
+cristal_estelar;MATERIAL;true;28;9;Cristal Estelar;Um cristal que emite uma luz suave e conserva energia sobrenatural.
+engrenagem_relicta;MATERIAL;true;24;8;Engrenagem Relícta;Uma engrenagem recuperada de máquinas antigas das Minas do Além-Túmulo.
+osso_ancestral;MATERIAL;true;18;6;Osso Ancestral;Um osso antigo conservado por forças sobrenaturais.
+raiz_corrompida;MATERIAL;true;25;8;Raiz Corrompida;Uma raiz tomada pela influência sombria que contamina o Bosque de Verdesvivos.
+nucleo_relampagolem;MATERIAL;false;;;Núcleo de Relampagolem;O núcleo de energia encontrado no interior de um Relampagolem.
+nucleo_executivo;MATERIAL;false;;;Núcleo Executivo;O núcleo central de C3O, responsável por seus sistemas artificiais.
+essencia_ancestral;MATERIAL;false;;;Essência Ancestral;Uma essência concentrada ligada ao antigo guardião da floresta.
+mancha_lamorstain;MATERIAL;false;;;Mancha de Lamorstain;Uma pequena porção da substância escura deixada por Lamorstain.
+nucleo_materia;MATERIAL;false;;;Núcleo da Matéria;Um núcleo mineral extraído de Defleto, guardião da matéria.
+prisma_essencia;MATERIAL;false;;;Prisma da Essência;Um prisma extraído de Refrata, guardiã da essência.
+sangue_colossal;MATERIAL;false;;;Sangue Colossal;A substância vermelho-vivo produzida pelo metabolismo de um Colossangue.
+nucleo_g3r3ntossauro;MATERIAL;false;;;Núcleo de G3R3NTOSS4URO;O núcleo de energia encontrado no interior do colossal robô-dinossauro.
+tecido_simples;MATERIAL;true;20;7;Tecido Simples;Tecido básico produzido a partir de fibras vegetais resistentes.
+couro_tratado;MATERIAL;true;35;12;Couro Tratado;Couro preparado para resistir melhor ao desgaste e ao uso em equipamentos.
+reagente_arcano;MATERIAL;true;40;14;Reagente Arcano;Um composto mágico preparado a partir de sementes arcanas e energia luminosa.
+liga_eletromecanica;MATERIAL;true;45;15;Liga Eletromecânica;Uma liga produzida pela combinação de metais e componentes eletromecânicos.
+placa_reforcada;MATERIAL;true;55;18;Placa Reforçada;Uma placa resistente produzida pela combinação de minerais e ligas metálicas.
 # Itens Chave
 poema_do_papai;KEY_ITEM;false;;;Poema do Papai;Um pequeno poema escrito pelo seu pai. Suas palavras lembram que sempre existe um caminho de volta para casa.
 # Armas

@@ -15,7 +15,7 @@ mata_agouro_o_vao;mata_agouro;o_vao;false;Portões Gigantes;Os gigantescos port�
 entrelugar_portal_oeste;entrelugar;praia_sanguemar;false;Portal Oeste;O portal revela a faixa de areia clara da Praia de Sanguemar.;1
 entrelugar_portal_subterraneo;entrelugar;minas_alem_tumulo;false;Portal Subterrâneo;O portal subterrâneo conduz às profundezas das Minas do Além-Túmulo.;1
 o_vao_portoes;o_vao;mata_agouro;false;Portões Gigantes;Os grandes portões de madeira se abrem para a Mata do Agouro.;1
-o_vao_rachadura;o_vao;gruta_relamparrocha;false;Rachadura Estreita;Uma rachadura estreita conduz aos túneis eletrificados da Gruta Relamparrocha.;1
+o_vao_rachadura;o_vao;gruta_relamparrocha;false;Rachadura Estreita;Uma rachadura estreita conduz aos túneis eletrificados da Gruta de Relamparrocha.;1
 praia_sanguemar_entrelugar;praia_sanguemar;entrelugar;false;Retornar;Você deixa a praia e retorna à cidade de Entrelugar.;
 minas_alem_tumulo_bree;minas_alem_tumulo;bree;false;Retornar;Você deixa as máquinas e os túneis para trás e inicia o caminho de volta a Bree.;
 minas_alem_tumulo_entrelinhas;minas_alem_tumulo;entrelinhas;false;Sair;Você segue os túneis de volta para a saída, em direção a Entrelinhas.;4

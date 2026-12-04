@@ -71,8 +71,7 @@ public class EnemyLoader {
 		CharacterAttribute weaknessAttribute = parseOptionalAttribute(fields[13], "weakness", id);
 
 		EnemyRank rank = EnemyRank.valueOf(fields[14].trim().toUpperCase(Locale.ROOT));
-		EnemyTargetProfile targetProfile = EnemyTargetProfile
-				.valueOf(fields[15].trim().toUpperCase(Locale.ROOT));
+		EnemyTargetProfile targetProfile = EnemyTargetProfile.valueOf(fields[15].trim().toUpperCase(Locale.ROOT));
 		String description = fields[16].trim().replace("\\n", System.lineSeparator());
 		double height = parsePositiveDecimal(fields[17], "height", id);
 		double weight = parsePositiveDecimal(fields[18], "weight", id);

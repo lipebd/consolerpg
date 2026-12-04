@@ -775,7 +775,7 @@ public class Main {
 			                new RequirementEvaluator(itemCatalog),
 			                party,
 			                campaignFlags);
-
+			
             World world =
                     new World(
 					party,

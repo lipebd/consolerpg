@@ -12,8 +12,8 @@ vencer_batalhas_preparacao;o_discipulo;3;1;WIN_BATTLE;verdes_ermos;3;Vença 3 ba
 obter_pelos_lupinos;o_discipulo;3;2;OBTAIN_ITEM;pelo_lupino;3;Obtenha 3 Pelos Lupinos.
 entregar_pelos_lupinos;o_discipulo;4;1;DELIVER_ITEM;pelo_lupino;3;Entregue 3 Pelos Lupinos ao Mestre Alquimista.
 retornar_mestre_preparacao;o_discipulo;4;2;TALK_TO_NPC;mestre_alquimista;1;Entregue os materiais e fale com o Mestre Alquimista.
-entrar_gruta_relamparrocha;o_discipulo;5;1;REACH_SCENARIO;gruta_relamparrocha;1;Entre na Gruta Relamparrocha.
-vencer_batalhas_gruta;o_discipulo;6;1;WIN_BATTLE;gruta_relamparrocha;3;Vença 3 batalhas na Gruta Relamparrocha.
+entrar_gruta_relamparrocha;o_discipulo;5;1;REACH_SCENARIO;gruta_relamparrocha;1;Entre na Gruta de Relamparrocha.
+vencer_batalhas_gruta;o_discipulo;6;1;WIN_BATTLE;gruta_relamparrocha;3;Vença 3 batalhas na Gruta de Relamparrocha.
 completar_gruta_relamparrocha;o_discipulo;6;2;COMPLETE_DUNGEON;gruta_relamparrocha;1;Encontre e resgate o discípulo do Mestre Alquimista.
 retornar_mestre_discipulo;o_discipulo;7;1;TALK_TO_NPC;mestre_alquimista;1;Retorne ao Mestre Alquimista.
 entregar_meruma_dourada;o_discipulo;7;2;DELIVER_ITEM;meruma_dourada;1;Entregue a Merumã Dourada ao Mestre Alquimista.
@@ -85,8 +85,8 @@ retornar_mentor_silencio;os_sete_caminhos;19;1;TALK_TO_NPC;mentor_silencio;1;Ret
 # Etapa 20 - Apresentação da Ruína
 conhecer_mentor_ruina;os_sete_caminhos;20;1;TALK_TO_NPC;mentor_ruina;1;Converse com o Mentor da Ruína e conheça a última prova.
 # Etapa 21 - Prova da Ruína
-vencer_batalhas_ruina;os_sete_caminhos;21;1;WIN_BATTLE;gruta_relamparrocha;3;Vença 3 batalhas na Gruta Relamparrocha.
-derrotar_amalgama_ruina;os_sete_caminhos;21;2;DEFEAT_ENEMY;goblin_amalgama;1;Derrote um Goblin Amálgama na Gruta Relamparrocha.
+vencer_batalhas_ruina;os_sete_caminhos;21;1;WIN_BATTLE;gruta_relamparrocha;3;Vença 3 batalhas na Gruta de Relamparrocha.
+derrotar_amalgama_ruina;os_sete_caminhos;21;2;DEFEAT_ENEMY;goblin_amalgama;1;Derrote um Goblin Amálgama na Gruta de Relamparrocha.
 # Etapa 22 - Retorno da Ruína
 retornar_mentor_ruina;os_sete_caminhos;22;1;TALK_TO_NPC;mentor_ruina;1;Retorne ao Mentor da Ruína e conclua as provas dos sete galhos.
 # Etapa 23 - Julgamento final

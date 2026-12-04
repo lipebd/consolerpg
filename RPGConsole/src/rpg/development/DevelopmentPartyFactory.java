@@ -21,20 +21,16 @@ public final class DevelopmentPartyFactory {
 	private static final List<MemberConfiguration> PARTY_CONFIGURATION =
 	        List.of(
 	                new MemberConfiguration(
-	                        "Flagelinho Silva",
-	                        "espectro",
-	                        20),
-	                new MemberConfiguration(
-	                        "La Metamorfica",
-	                        "atirador",
-	                        20),
-	                new MemberConfiguration(
-	                        "Michael Jackson",
+	                        "César Augusto",
 	                        "bardo",
 	                        20),
 	                new MemberConfiguration(
-	                        "Justin Bieber",
-	                        "druida",
+	                        "Felipe Bachtchen",
+	                        "espectro",
+	                        20),
+	                new MemberConfiguration(
+	                        "Matheus Leandro",
+	                        "metamorfo",
 	                        20));
 
 	private static final int INITIAL_GOLD = 5000;
@@ -104,7 +100,7 @@ public final class DevelopmentPartyFactory {
 					GOLD_MODIFIER_USES
 			);
 		}
-		for(int i = 0; i<4; i++) {
+		for(int i = 0; i<3; i++) {
 			
 		party.getMembers().get(i).takeDamage(party.getMembers().get(i).getMaxHp()-1);
 		}

@@ -16,7 +16,7 @@ public final class CityMenu {
 
 	public CityMenu(ConsoleInput consoleInput, WorldClock worldClock) {
 		this.consoleInput = Objects.requireNonNull(consoleInput, "Console input cannot be null.");
-
+		
 		this.worldClock = Objects.requireNonNull(worldClock, "World clock cannot be null.");
 	}
 
@@ -68,7 +68,6 @@ public final class CityMenu {
 			    feedbackMessage = null;
 			    continue;
 			}
-
 			if (choice.equals("0")) {
 				return Optional.empty();
 			}
