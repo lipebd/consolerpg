@@ -1,0 +1,43 @@
+RPGCONSOLE V8 - PROVA DE VIABILIDADE DE BGM
+
+Este pacote e uma demonstracao local e nao faz parte da release oficial v8.0.0.
+
+PREPARACAO
+
+1. Na raiz do repositorio, crie uma branch local baseada na tag oficial:
+
+   git switch -c demo/v8-bgm v8.0.0
+
+2. Extraia este ZIP na raiz do projeto, preservando as pastas.
+
+3. Nao adicione, commite, envie ou mescle estas alteracoes na master.
+
+EXECUCAO PELO ECLIPSE
+
+Execute o projeto normalmente. O diretorio de trabalho deve continuar sendo a raiz
+do RPGConsole para que os arquivos em data/audio sejam encontrados.
+
+PACOTE WINDOWS DEMONSTRATIVO
+
+Na raiz do projeto, execute:
+
+cmd.exe /c packaging\windows\build-bgm-demo.cmd
+
+O script inclui o modulo java.desktop e gera:
+
+output\RPGConsole-v8.0.0-bgm-demo-windows-x64.zip
+
+COMPORTAMENTO ESPERADO
+
+* Batalha normal: data/audio/battle_normal.wav
+* Batalha de chefe: data/audio/battle_boss.wav
+* Batalha epica: data/audio/battle_epic.wav
+* As faixas tocam em loop durante a batalha.
+* A musica para ao abrir as recompensas, fugir, sofrer derrota ou ocorrer uma falha.
+* Falhas de carregamento ou de dispositivo de audio nao interrompem o jogo.
+
+LIMITES INTENCIONAIS
+
+Nao existem efeitos sonoros, configuracao de volume, fade, outras BGMs ou
+persistencia de preferencias. Esta implementacao serve somente para demonstrar a
+viabilidade da proposta antes da discussao de um sistema definitivo para a V9.
